@@ -1,0 +1,6 @@
+.env
+front/node_modules
+app/__pycache__
+.pytest_cache
+tests/__pycache__
+ecotrack.db
